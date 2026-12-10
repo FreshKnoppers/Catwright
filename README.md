@@ -1,5 +1,7 @@
 # Catwright
 
+**Unsupported.** Mistral now ships an official desktop app for Vibe ( Vibe Desktop). Catwright is no longer maintained, receives no fixes or updates, and is provided as-is. Please use the official app instead.
+
 [![CI](https://github.com/FreshKnoppers/Catwright/actions/workflows/ci.yml/badge.svg)](https://github.com/FreshKnoppers/Catwright/actions/workflows/ci.yml)
 
 A native desktop app for the **Mistral Vibe** coding agent, written in Rust
